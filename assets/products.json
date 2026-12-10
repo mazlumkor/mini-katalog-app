@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "title": "Kablosuz Kulak Üstü Kulaklık",
+    "category": "Ses",
+    "price": 2499.90,
+    "rating": 4.8,
+    "description": "Aktif gürültü engelleme özelliği ve 40 saate kadar pil ömrü sunan katlanabilir kablosuz kulaklık.",
+    "specs": {
+      "Bağlantı": "Bluetooth 5.3",
+      "Pil Ömrü": "40 Saat",
+      "Ağırlık": "245 g",
+      "Renk": "Mat Siyah"
+    },
+    "iconName": "headphones",
+    "colorHex": "1E293B"
+  },
+  {
+    "id": 2,
+    "title": "Akıllı Saat Pro",
+    "category": "Giyilebilir",
+    "price": 3899.00,
+    "rating": 4.7,
+    "description": "AMOLED ekran, adım ve nabız takibi, suya dayanıklı kasa ile günlük kullanım için tasarlanmış akıllı saat.",
+    "specs": {
+      "Ekran": "1.43 inç AMOLED",
+      "Suya Dayanıklılık": "5 ATM",
+      "Pil Ömrü": "10 Gün",
+      "Kordon": "Silikon"
+    },
+    "iconName": "watch",
+    "colorHex": "0F766E"
+  },
+  {
+    "id": 3,
+    "title": "Mekanik Mini Klavye",
+    "category": "Aksesuar",
+    "price": 1750.00,
+    "rating": 4.9,
+    "description": "Kompakt %65 boyutunda, sessiz kırmızı switch'li ve RGB aydınlatmalı kablosuz mekanik klavye.",
+    "specs": {
+      "Düzen": "%65 Kompakt",
+      "Switch": "Red Switch",
+      "Bağlantı": "USB-C / Bluetooth",
+      "Aydınlatma": "RGB"
+    },
+    "iconName": "keyboard",
+    "colorHex": "4338CA"
+  },
+  {
+    "id": 4,
+    "title": "Taşınabilir Bluetooth Hoparlör",
+    "category": "Ses",
+    "price": 1299.50,
+    "rating": 4.6,
+    "description": "Güçlü bas performansı ve suya dayanıklı dış yüzeyiyle açık alanlar için kompakt hoparlör.",
+    "specs": {
+      "Güç": "20W RMS",
+      "Koruma": "IPX7 Su Geçirmez",
+      "Pil Ömrü": "12 Saat",
+      "Şarj": "USB-C"
+    },
+    "iconName": "speaker",
+    "colorHex": "B45309"
+  },
+  {
+    "id": 5,
+    "title": "Ergonomik Kablosuz Mouse",
+    "category": "Aksesuar",
+    "price": 890.00,
+    "rating": 4.5,
+    "description": "Sessiz tıklama tuşları ve ayarlanabilir DPI hassasiyetiyle uzun çalışma saatleri için ergonomik mouse.",
+    "specs": {
+      "Hassasiyet": "800 - 4000 DPI",
+      "Bağlantı": "2.4 GHz + Bluetooth",
+      "Pil": "Şarjlı (USB-C)",
+      "Tuş Sayısı": "6"
+    },
+    "iconName": "mouse",
+    "colorHex": "334155"
+  },
+  {
+    "id": 6,
+    "title": "Alüminyum Laptop Standı",
+    "category": "Aksesuar",
+    "price": 649.00,
+    "rating": 4.8,
+    "description": "Katlanabilir alüminyum gövdesi ile ekranı göz hizasına taşıyan ve hava akışını artıran masa standı.",
+    "specs": {
+      "Malzeme": "Anodize Alüminyum",
+      "Uyumluluk": "11 - 16 inç",
+      "Kademe": "6 Açı Ayarı",
+      "Ağırlık": "260 g"
+    },
+    "iconName": "laptop",
+    "colorHex": "475569"
+  },
+  {
+    "id": 7,
+    "title": "Hızlı Şarj Powerbank 20000mAh",
+    "category": "Güç",
+    "price": 1190.00,
+    "rating": 4.7,
+    "description": "Çift USB-C çıkışı ve dijital yüzde göstergesiyle telefon ve tabletleri hızlı şarj eden taşınabilir batarya.",
+    "specs": {
+      "Kapasite": "20.000 mAh",
+      "Çıkış Gücü": "30W PD",
+      "Portlar": "2x USB-C, 1x USB-A",
+      "Ekran": "Dijital LED"
+    },
+    "iconName": "battery",
+    "colorHex": "0369A1"
+  },
+  {
+    "id": 8,
+    "title": "Akıllı Masa Lambası",
+    "category": "Aydınlatma",
+    "price": 980.00,
+    "rating": 4.6,
+    "description": "Dokunmatik parlaklık ve renk sıcaklığı ayarına sahip göz yormayan minimalist LED masa lambası.",
+    "specs": {
+      "Renk Sıcaklığı": "3000K - 6000K",
+      "Parlaklık": "5 Kademe",
+      "Güç": "10W LED",
+      "Bağlantı": "USB-C"
+    },
+    "iconName": "light",
+    "colorHex": "7C3AED"
+  }
+]
